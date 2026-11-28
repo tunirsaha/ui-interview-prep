@@ -34,6 +34,8 @@ cd ui-interview-prep/javascript
 node 00-basics.js
 ```
 
+Or skip running altogether: every example has its expected output in a comment next to it, so you can just read the files.
+
 Browser-only files are marked in each track's README.
 
 ## Contributing
