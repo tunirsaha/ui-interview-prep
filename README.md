@@ -3,7 +3,7 @@
 Runnable, example-first prep for UI and front-end interviews: JavaScript, React, Angular and more, organised as study paths with expected output in every file.
 
 <p align="center">
-  <img src="assets/never-done.png" alt="Meme: 'Website is done!' 'False. A website is never done.'" width="420">
+  <img src="README-banner.png" alt="Meme: 'Website is done!' 'False. A website is never done.'" width="420">
 </p>
 
 <p align="center"><em>Neither is interview prep. Tracks are added one at a time, so expect this repo to keep growing.</em></p>
